@@ -1,6 +1,6 @@
 cask "wardflare" do
-  version "1.1.0"
-  sha256 "197bf4205a0c5d44aaf5a21e7b78ed4c2d3f0b8c6eceb69298e1f2f682fc5644"
+  version "1.2.0"
+  sha256 "ec7283a71a666b421eb939072b84cea0918b6d8a3bd3403b934182daf41380dc"
 
   url "https://github.com/0ld3r/Wardflare/releases/download/v#{version}/Wardflare-#{version}.dmg"
   name "Wardflare"
