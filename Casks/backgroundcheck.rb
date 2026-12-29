@@ -20,6 +20,8 @@ cask "backgroundcheck" do
 
   zap trash: [
     "~/Library/Application Support/BackgroundCheck",
+    "~/Library/Caches/io.github.0ld3r.BackgroundCheck",
+    "~/Library/HTTPStorages/io.github.0ld3r.BackgroundCheck",
     "~/Library/Preferences/io.github.0ld3r.BackgroundCheck.plist",
   ]
 end
