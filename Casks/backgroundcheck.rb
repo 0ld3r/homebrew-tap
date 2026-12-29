@@ -2,7 +2,7 @@ cask "backgroundcheck" do
   version "0.1.0"
   sha256 "0000000000000000000000000000000000000000000000000000000000000000"
 
-  url "https://github.com/0ld3r/BackgroundCheck/releases/download/v#{version}/BackgroundCheck-#{version}.zip"
+  url "https://github.com/0ld3r/BackgroundCheck/releases/download/v#{version}/BackgroundCheck-#{version}.dmg"
   name "BackgroundCheck"
   desc "Reports new startup items, browser extensions and changed security settings"
   homepage "https://github.com/0ld3r/BackgroundCheck"
