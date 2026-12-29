@@ -1,6 +1,6 @@
 cask "backgroundcheck" do
-  version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.0.0"
+  sha256 "744364ad57f55445517f195935ec6c40df8371b9f562652d3331f9ddcf4620cb"
 
   url "https://github.com/0ld3r/BackgroundCheck/releases/download/v#{version}/BackgroundCheck-#{version}.dmg"
   name "BackgroundCheck"
